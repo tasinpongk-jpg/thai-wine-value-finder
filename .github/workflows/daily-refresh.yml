@@ -1,9 +1,6 @@
 name: Daily catalog refresh
 
 on:
-  schedule:
-    # 06:30 Asia/Bangkok every day. GitHub cron is UTC.
-    - cron: "30 23 * * *"
   workflow_dispatch:
 
 permissions:
